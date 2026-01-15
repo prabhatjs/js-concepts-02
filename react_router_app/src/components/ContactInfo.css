@@ -1,0 +1,30 @@
+.contact-info-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f0f4f8;
+    height: 100vh; /* Full viewport height */
+  }
+  
+  .contact-info {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+  }
+  
+  .contact-info div {
+    font-size: 1.2rem;
+    margin: 10px 0;
+    color: #34495e;
+  }
+  
+  .contact-info div strong {
+    color: #2980b9;
+  }
+  

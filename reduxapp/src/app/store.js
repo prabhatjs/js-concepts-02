@@ -1,0 +1,3 @@
+import {configureStore} from '@reduxjs/toolkit'
+//way of creating store....
+export const mystore=configureStore({})

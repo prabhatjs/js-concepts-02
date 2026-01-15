@@ -1,0 +1,104 @@
+
+
+Question	Answer
+⁡⁢⁢⁢1. What is Docker Compose?	
+
+Docker Compose is a tool that helps you define and manage multi-container applications.
+Using a YAML file, we can define services, networks, and volumes for our containers.⁡
+
+⁡⁣⁣⁢𝟮. 𝗪𝗵𝗮𝘁 𝗶𝘀 𝘁𝗵𝗲 𝗽𝘂𝗿𝗽𝗼𝘀𝗲 𝗼𝗳 𝗱𝗼𝗰𝗸𝗲𝗿-𝗰𝗼𝗺𝗽𝗼𝘀𝗲.𝘆𝗺𝗹 𝗳𝗶𝗹𝗲?	
+
+𝗧𝗵𝗲 𝗱𝗼𝗰𝗸𝗲𝗿-𝗰𝗼𝗺𝗽𝗼𝘀𝗲.𝘆𝗺𝗹 𝗳𝗶𝗹𝗲 𝗶𝘀 𝘄𝗵𝗲𝗿𝗲 𝘄𝗲 𝗱𝗲𝗳𝗶𝗻𝗲 𝗮𝗹𝗹 𝘁𝗵𝗲 𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀, 𝗰𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝘀, 
+𝗻𝗲𝘁𝘄𝗼𝗿𝗸𝘀, 𝗮𝗻𝗱 𝘃𝗼𝗹𝘂𝗺𝗲𝘀 𝗳𝗼𝗿 𝗼𝘂𝗿 𝗮𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻. 𝗜𝘁 𝘀𝗽𝗲𝗰𝗶𝗳𝗶𝗲𝘀 𝘁𝗵𝗲 𝗰𝗼𝗻𝗳𝗶𝗴𝘂𝗿𝗮𝘁𝗶𝗼𝗻 𝗳𝗼𝗿 𝘁𝗵𝗲 𝗰𝗼𝗻𝘁𝗮𝗶𝗻𝗲𝗿𝘀 𝘁𝗵𝗮𝘁
+𝗿𝘂𝗻 𝘁𝗼𝗴𝗲𝘁𝗵𝗲𝗿 𝗮𝘀 𝗽𝗮𝗿𝘁 𝗼𝗳 𝗮𝗻 𝗮𝗽𝗽.⁡
+
+⁡⁢⁣⁣3. What is a service in Docker Compose?	
+
+A service is a container that performs a specific function in your application,
+such as a database service, backend service, or frontend service.⁡
+
+⁡⁣⁢⁣4. How can you run a multi-container application using Docker Compose?
+
+In Docker Compose, we create a docker-compose.yml file to define multiple services.
+Then, we can run all the containers together using the docker-compose up command.⁡
+
+⁡⁢⁢⁢5. What is the difference between docker-compose up and docker-compose down?
+
+docker-compose up starts the containers defined in the docker-compose.yml file,
+while docker-compose down stops all containers and cleans up networks and volumes.⁡
+
+6. What is a volume in Docker Compose?	
+
+A volume is a persistent storage used by containers. 
+It ensures that the data stored inside the container is not lost even if the container is restarted.
+Volumes are defined in Docker Compose for data persistence.
+
+7. How to define a custom network in Docker Compose?
+
+To define a custom network, you specify it in the networks section of the docker-compose.yml file.
+Example: networks: custom_network: driver: bridge.
+
+8. How to scale services in Docker Compose?
+
+You can scale services in Docker Compose by using the docker-compose up --scale command.
+Example: docker-compose up --scale web=3 will run 3 instances of the web service.
+
+9. What is the purpose of depends_on in Docker Compose?
+
+The depends_on option ensures that one service starts only after another service has started. It helps define the dependency order between services.
+
+10. Can you use Docker Compose with Docker Swarm?
+
+Yes, Docker Compose can be used with Docker Swarm. In Docker Swarm, 
+we use docker stack deploy to deploy the services defined in the docker-compose.yml file.
+
+11. How to define build context in Docker Compose?	
+
+To define the build context, use build: context: ./path in the docker-compose.yml file. 
+This points to the location of the Dockerfile to build the image.
+
+12. What is the default network created by Docker Compose?	
+
+By default, Docker Compose creates a bridge network in which all the containers can communicate. 
+If no custom network is specified, this default network is used.
+
+13. How to handle environment variables in Docker Compose?	
+
+You can handle environment variables in Docker Compose by defining them inline in the docker-compose.yml file,
+using an .env file, or using the env_file option to load variables from external files.
+
+14. How do you use Docker Compose to run a specific service?	
+
+To run a specific service, use the command docker-compose up <service_name>. For example,
+docker-compose up web will run only the web service.
+
+15. What are the different ways to define environment variables in Docker Compose?	
+
+1)Inline in docker-compose.yml.
+2) Use an .env file.
+3) Use env_file to load external environment variable files.
+
+16. What is the purpose of the docker-compose logs command?	
+
+The docker-compose logs command allows you to view the logs from running containers.
+It aggregates and displays logs from all services by default.
+17. What is the use of the volumes keyword in Docker Compose?
+
+The volumes keyword is used to define persistent storage that containers can access.
+This ensures that data is not lost when containers are stopped or restarted.
+
+18. How to update a service in Docker Compose?	
+
+To update a service, first run docker-compose down to stop the services,
+then make the necessary changes in the docker-compose.yml file, and finally use docker-compose up to
+ restart the services with the updated config.
+
+19. How does Docker Compose handle logs from multiple services?
+
+Docker Compose automatically fetches and aggregates logs from all services in the application.
+You can use docker-compose logs to view the logs from all services at once.
+
+20. What is the purpose of the build option in Docker Compose?
+
+The build option is used to build Docker images for services. 
+It defines the context for building the image, such as the directory where the Dockerfile is located.

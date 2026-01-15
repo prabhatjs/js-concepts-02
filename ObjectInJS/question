@@ -1,0 +1,221 @@
+
+Basic Array Questions:
+
+What is the difference between map(), filter(), and reduce()?
+How do you reverse an array in JavaScript?
+How would you find the largest number in an array?
+How would you find the sum of all elements in an array?
+Write a function to remove duplicates from an array.
+How do you find the index of an element in an array?
+How do you merge two arrays into one?
+How do you get the first element of an array?
+How do you get the last element of an array?
+Write a function to check if an array is empty.
+
+Array and Object Destructuring:
+
+done-->What is array destructuring? Provide an example.
+done-->What is object destructuring? Provide an example.
+done-->How do you assign default values while destructuring an array?
+done-->How do you assign default values while destructuring an object?
+done-->Can you destructure nested arrays or objects? Provide an example.
+
+Array Methods:
+
+done-->What is the forEach() method used for in arrays?
+done-->What is the some() method in arrays? How does it work?
+done-->How does every() method work in arrays?
+done->How does the find() method work in arrays?
+What is the includes() method in arrays?
+
+Advanced Array Methods:
+
+How does reduce() work? Can you give an example?
+What is the difference between map() and forEach()?
+How do you flatten a nested array in JavaScript?
+How do you sort an array of numbers in ascending order?
+How do you sort an array of strings alphabetically?
+
+Array Transformation:
+
+Write a function to double each element in an array using map().
+Write a function to filter out all odd numbers from an array.
+How would you convert an array of numbers to an array of their square roots?
+How would you transform an array of objects based on a specific property?
+How do you check if an array contains a specific object?
+
+Objects Basics:
+
+What is the difference between an object and an array in JavaScript?
+How do you access an object’s property?
+How do you add or update a property in an object?
+How do you delete a property from an object?
+How can you check if an object has a specific property?
+
+Object Methods:
+
+What is Object.keys()? Provide an example.
+What is Object.values()? Provide an example.
+What is Object.entries()? Provide an example.
+How do you create a copy of an object in JavaScript?
+How do you merge two objects in JavaScript?
+
+Advanced Object Operations:
+
+What is Object.assign() used for?
+What is Object.freeze() and how does it work?
+What is Object.create() and when would you use it?
+How do you get the prototype of an object in JavaScript?
+Can you iterate over an object's properties? How?
+
+Nested Objects:
+
+How do you access a nested property in an object?
+How would you safely access a nested property using optional chaining (?.)?
+How would you transform nested objects into flat objects?
+How can you deep clone a nested object?
+How can you loop through all properties, including nested ones, of an object?
+
+done--Combining Arrays and Objects:
+
+done--How can you transform an object into an array of its key-value pairs?
+done--How would you convert an array into an object with specific properties as keys?
+done--How can you extract specific properties from an array of objects using map()?
+done--how would you group data from an array of objects by a specific property?
+done--How would you aggregate values of specific properties in an array of objects?
+
+Deep Cloning and Shallow Cloning:
+
+What is the difference between deep cloning and shallow cloning an object?
+How would you deep clone an object using JSON methods?
+What is the Object.assign() method used for in deep cloning?
+Can arrays be deep cloned in JavaScript? How?
+How do you clone an object containing nested arrays or objects?
+
+Error Handling:
+
+How do you handle errors in JavaScript when working with arrays or objects?
+How do you throw custom errors for specific conditions related to array or object operations?
+What are try, catch, and finally used for in JavaScript error handling?
+How can you handle asynchronous errors in JavaScript?
+
+Practical JavaScript Tasks:
+
+How do you check if an array contains only numbers?
+How do you find all unique values in an array of objects?
+How do you check if an object has a property with a specific value?
+How would you merge two arrays without duplicates?
+Write a function to get the common elements between two arrays.
+Write a function to calculate the total of all amount properties in an array of objects.
+
+Array and Object Comparison:
+
+How do you compare two arrays in JavaScript?
+How do you compare two objects for equality in JavaScript?
+How do you find the differences between two arrays or two objects?
+How do you merge two objects with the same property names?
+How do you sort an array of objects based on a specific property?
+
+Working with Dates:
+
+done-How would you store a date in an object?
+done-How would you format a date in an object in JavaScript?
+done-How would you calculate the difference between two dates stored in an array of objects?
+done-How would you convert a string to a date in JavaScript?
+done-How would you sort an array of objects based on date values?
+
+Performance Optimization:
+
+How can you improve the performance of searching for an object in an array?
+How can you optimize the performance of filtering an array of objects with a large dataset?
+How can you prevent array mutation in JavaScript?
+How would you ensure immutability of an object?
+How do you handle large objects or arrays in memory?
+
+Advanced Array and Object Topics:
+
+How does the Array.prototype.sort() method work internally?
+How would you remove falsy values (e.g., undefined, null, NaN, etc.) from an array?
+How can you create a deep comparison function for arrays and objects?
+How can you compare two objects deeply (including nested structures)?
+What is the importance of prototypes in objects in JavaScript?
+
+Practical Real-World Questions:
+
+Given an array of objects with user data, how would you find users older than 30?
+How would you convert an array of objects into a query string for a URL?
+How would you extract unique values from an array of objects based on a particular field?
+How do you group an array of objects based on a specific key (e.g., by category)?
+How would you implement pagination in an array of objects?
+Given a dataset, how would you calculate the average of a particular property in an array of objects?
+How would you implement a method to remove an item from an array of objects based on a specific condition?
+How would you calculate the number of occurrences of a specific property value in an array of objects?
+Given a list of products, how would you group them by category in JavaScript?
+Write a function that merges two objects and adds their properties together if they share the same key.
+
+
+JSON and Object Manipulation
+1. Convert a JS value to a JSON string.
+2. Perform a deep copy of a value, handling circular references.
+3. Convert a JSON string back to a JS value.
+4. Merge two objects, deeply combining properties.
+5. Deep freeze an object, preventing any changes.
+6. Write a polyfill for `typeof` to return the correct type.
+7. Convert a JS object into a query string.
+8. Parse a query string back into a JS object.
+9. Return the longest word in a string.
+10. Compare two objects for deep equality.
+11. Flatten a deeply nested object.
+12. Rename keys in an object based on a mapping.
+
+➤ Asynchronous Programming
+13. Implement Promise.any and Promise.allSettled.
+15. Run N async tasks in series.
+16. Execute N async tasks concurrently.
+17. Execute N async tasks in a race condition.
+18. Throttle promises to limit API request rates.
+19. Cache identical API requests to avoid redundancy.
+20. Retry a promise-based function a specified number of times.
+21. Implement a timeout for a promise.
+22. Combine multiple promise-based functions, executing in parallel.
+
+➤ Event Handling and Callbacks
+23. Build a class that can subscribe to and emit events.
+24. Write a debounce function with a cancel method.
+25. Implement a throttle function with a cancel method.
+26. Write your own version of the `call` method.
+27. Develop polyfills for `call`, `apply`, and `bind`.
+28. Implement a simple pub/sub pattern.
+29. Write a custom event emitter for once-only listeners.
+30. Handle event delegation.
+
+➤ Functional Programming
+31. Memoize a function taking a single argument.
+32. Write a pipe function that chains N functions.
+33. Write a curried function supporting placeholders.
+34. Create a polyfill for `Object.assign`.
+35. Write a polyfill for Lodash's `memoize` function.
+36. Calculate factorial using recursion.
+37. Generate Fibonacci numbers up to N.
+38. Implement a custom _chunk function like Lodash.
+39. Implement compose, combining functions from right to left.
+40. Implement lazy evaluation for a chain of functions.
+41. Flatten an array of arrays using reduce.
+
+➤ Array and String Manipulation
+42. Check if two values are deeply equal.
+43. Recursively flatten an array to a single level.
+44. Implement negative indexing in arrays using Proxies.
+45. Create a custom version of Lodash's
+_.get method.
+46. Find the intersection of two arrays.
+47. Remove duplicates from an array.
+48. Sort an array of objects by a property.
+49. Group an array of objects by a property.
+50. Rotate an array to the left by k positions.
+
+➤ DOM Manipulation and Events
+52. Add an event listener to multiple elements.
+53. Remove all child nodes from a DOM element.
+54. Toggle a class on an element when clicked.
+55. Clone a DOM element and its children.
